@@ -84,5 +84,3 @@
 4. parseInt() => berfungsi utk mengurai (parsing) nilai menjadi bilangan bulat (integer) sesuai basis sistem bilangan yg ditentukan
 
 5. setTimeout() => berfungsi utk memberikan jadwal /waktu eksekusi sebuah fungsi setelah jeda waktu tertentu dalam milidetik
-
-//berikan contoh penggunaannya
